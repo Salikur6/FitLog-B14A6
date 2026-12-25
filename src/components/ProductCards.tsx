@@ -15,7 +15,7 @@ interface IProductData {
 const ProductCards = ({data}:IProductData) => {
     console.log(data)
     return (
-        <div className='border border-[#9CA3AF] rounded-3xl'>
+        <div className='border border-[#9CA3AF] rounded-3xl cursor-pointer'>
             <div>
                 <Image src={data.image} width={0} sizes='100vw' height={0} className='rounded-3xl h-60 w-full object-cover' alt={data.description}></Image>
             </div>
