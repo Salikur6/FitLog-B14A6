@@ -5,6 +5,8 @@ import Navbar from "@/components/Navbar";
 import Banner from "@/components/Banner";
 import Footer from "@/components/Footer";
 import variables from "daisyui/functions/variables";
+import PlanProvider from "@/components/productContext";
+import { Toaster } from "react-hot-toast";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -34,7 +36,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${oswald.className} ${oswald.variable} h-full antialiased scroll-smooth`}
     >
       <body className="min-h-full flex flex-col">
-        <header>
+       <PlanProvider>
+
+         <header>
           <Navbar></Navbar>
         </header>
         <main>{children}</main>
@@ -42,6 +46,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <footer>
           <Footer></Footer>
         </footer>
+              <Toaster position="top-center" />
+
+       </PlanProvider>
       </body>
     </html>
   );

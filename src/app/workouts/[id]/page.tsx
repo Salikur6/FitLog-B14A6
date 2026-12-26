@@ -1,4 +1,5 @@
 import { LibraryDetailsData } from '@/components/api';
+import WorkoutButtons from '@/components/WorkoutButtons';
 import Image from 'next/image';
 import React from 'react';
 
@@ -114,46 +115,8 @@ const workoutDetailsPage = async({params}:{params: Promise<{id:string}>}) => {
       {/* Action Buttons */}
       <div className="flex flex-wrap items-center gap-4 mt-8">
 
-        <button
-          type="button"
-          className="flex items-center justify-center gap-2 bg-[#C2F800] text-black text-sm font-bold px-5 py-3 rounded-xl cursor-pointer hover:bg-[#ADD900] transition"
-        >
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <rect x="3" y="4" width="18" height="18" rx="2" />
-            <path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" />
-          </svg>
 
-          Add to today&apos;s plan
-        </button>
-
-        <button
-          type="button"
-          className="flex items-center justify-center gap-2 border border-[#30333D] text-white text-sm font-medium px-5 py-3 rounded-xl cursor-pointer hover:bg-[#161922] transition"
-        >
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
-          </svg>
-
-          Save for later
-        </button>
+<WorkoutButtons workout={detailsData} />
 
       </div>
     </div>

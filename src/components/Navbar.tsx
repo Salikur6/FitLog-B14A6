@@ -1,16 +1,17 @@
-import React from 'react';
+'use client'
 import logo from '@/assets/logo.png'
 import Image from 'next/image';
 import NavLinks from './NavLinks';
 import Link from 'next/link';
+import { usePlan } from './productContext';
 
 const Navbar = () => {
-
+const { plan } = usePlan();
 
     const links = <>
     
      <li><NavLinks href='/'>Workouts</NavLinks></li>
-     <li><NavLinks href='/plans'>My Plan</NavLinks></li>
+     <li><NavLinks href='/my-plan'>My Plan</NavLinks></li>
      
     
     </>
@@ -46,14 +47,23 @@ const Navbar = () => {
 
     </ul>
   </div>
-  <div className="navbar-end">
-<ul className='flex flex-wrap justify-end items-center'>
-  
- <li className='btn rounded-2xl '><NavLinks href='/plans'>Plan <span className=' bg-[#ccff00] text-black py-0.5 p-1.5 rounded-full ml-1 '>0</span></NavLinks></li>  
- <li className='btn rounded-2xl'><NavLinks href='/plans'>Saved <span className=' border py-0.5 p-1.5 rounded-full ml-1'>0</span></NavLinks></li>  
-</ul>
- 
- </div>
+ <div className="navbar-end gap-3 text-sm">
+
+  <Link href="/my-plan">
+    Plan
+    <span className="badge bg-[#C2F800] text-black ml-2">
+      {plan.today.length}
+    </span>
+  </Link>
+
+  <Link href="/my-plan?tab=saved">
+    Saved
+    <span className="badge badge-outline ml-2">
+      {plan.saved.length}
+    </span>
+  </Link>
+
+</div>
 </div>
         </div>
     );
