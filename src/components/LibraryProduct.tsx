@@ -8,7 +8,7 @@ const LibraryProduct = async() => {
     const productData: libraryDataTypes[] = await LlibraryData()
     console.log(productData)
     return (
-        <div className='my-10 container mx-auto p-3'>
+        <div className='my-10 container mx-auto p-3' id='workout'>
             <div>
                 <h2 className='text-4xl font-bold mb-3'>The Library</h2>
             <p className='text-[#9CA3AF]'>

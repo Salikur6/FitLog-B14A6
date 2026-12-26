@@ -8,7 +8,7 @@ const NavLinks = ({href, children}: {href: string, children: ReactNode}) => {
 
 let style = 'font-bold';
 if(pathName === href || pathName.startsWith(href + '/')){
-style = 'font-bold text-primary'
+style = 'font-bold text-[#C2F800] bg-[#1A2312]'
 }
 
 

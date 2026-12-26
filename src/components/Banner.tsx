@@ -8,7 +8,7 @@ const Banner = () => {
         <div className="space-y-5">
           <h4 className="font-bold text-[#C2F800]">WORKOUT LIBRARY</h4>
 
-          <h1 className="font-extrabold text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+          <h1 className="font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl uppercase">
             TRAIN WITH INTENT. <br /> LOG  EVERY SET.
           </h1>
           <p className="text-[#9CA3AF]">
@@ -16,9 +16,9 @@ const Banner = () => {
             into today's plan, and watch the week's work add up.
           </p>
 
-          <button className="btn text-black font-bold bg-[#C2F800]">
+          <a className="btn text-black font-bold bg-[#C2F800]" href="#workout">
             BROWSER WORKOUTS
-          </button>
+          </a>
         </div>
 
         {/* banner image right side  */}

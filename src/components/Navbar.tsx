@@ -9,7 +9,7 @@ const Navbar = () => {
 
     const links = <>
     
-     <li><NavLinks href='/workouts'>Workouts</NavLinks></li>
+     <li><NavLinks href='/'>Workouts</NavLinks></li>
      <li><NavLinks href='/plans'>My Plan</NavLinks></li>
      
     
@@ -47,10 +47,10 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end">
-<ul className='flex flex-wrap justify-end'>
+<ul className='flex flex-wrap justify-end items-center'>
   
- <li className='btn rounded-2xl'><NavLinks href='/plans'>Plan 0</NavLinks></li>  
- <li className='btn rounded-2xl'><NavLinks href='/plans'>Saved 0</NavLinks></li>  
+ <li className='btn rounded-2xl '><NavLinks href='/plans'>Plan <span className=' bg-[#ccff00] text-black py-0.5 p-1.5 rounded-full ml-1 '>0</span></NavLinks></li>  
+ <li className='btn rounded-2xl'><NavLinks href='/plans'>Saved <span className=' border py-0.5 p-1.5 rounded-full ml-1'>0</span></NavLinks></li>  
 </ul>
  
  </div>

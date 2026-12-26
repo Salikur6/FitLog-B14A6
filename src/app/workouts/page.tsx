@@ -1,11 +1,11 @@
 import React from 'react';
 
-const WorkOutsPage = () => {
+const workoutPage = () => {
     return (
         <div>
-            this is work out page
+            
         </div>
     );
 };
 
-export default WorkOutsPage;
+export default workoutPage;
